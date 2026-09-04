@@ -8,13 +8,14 @@
 4. **Evaluar advertencias y vencimientos:** Detectar incompatibilidades entre alimentos y preferencias del usuario, así como alertar sobre productos próximos a caducar.
 5. **Registrar notas personales:** Guardar observaciones privadas asociadas a los productos almacenados en la despensa.
 
+## Diagrama conceptual de clases
 <img width="850" height="850" alt="DC DS tp03" src="https://github.com/user-attachments/assets/ef3b2948-f5c2-4142-88e2-443a1f0f80ad" />
 [Descargar archivo editable (.asta)](https://drive.google.com/file/d/1JJ2RUZbMRq8V5KyaqS3DJ1ExCtCuyWv_/view?usp=sharing)
 
-### Domain Service
+## Justificación del Domain Service
 Se incorpora `DietaryWarningDomainService` para evaluar de forma desacoplada la coincidencia entre los ingredientes y alérgenos de un `Product` contra las restricciones declaradas en un `UserProfile`, regla de negocio que involucra múltiples Aggregates y no pertenece naturalmente a uno solo.
 
-### Invariantes del modelo
+## Invariantes del modelo
 1. **Validez de cantidades:** Toda cantidad (`Quantity`) asociada a un ítem de despensa debe ser estrictamente positiva (`amount > 0`) y contar con una unidad definida.
 2. **Aislamiento por usuario:** Cada despensa (`Pantry`) pertenece de manera exclusiva a un usuario (`userId`), impidiendo modificaciones por parte de terceros.
 3. **Unicidad de catálogo interno:** Un producto persistido en la base interna se identifica unívocamente por su código de barras (`Barcode`), evitando registros duplicados para un mismo código.
