@@ -7,7 +7,8 @@
 3. **Configurar preferencias y perfil alimentario:** Registrar alérgenos e ingredientes a vigilar para contrastar contra los productos.
 4. **Evaluar advertencias y vencimientos:** Detectar incompatibilidades entre alimentos y preferencias del usuario, así como alertar sobre productos próximos a caducar.
 5. **Registrar notas personales:** Guardar observaciones privadas asociadas a los productos almacenados en la despensa.
-<img width="1742" height="1420" alt="DC DS tp03" src="https://github.com/user-attachments/assets/ef3b2948-f5c2-4142-88e2-443a1f0f80ad" />
+
+<img width="850" height="850" alt="DC DS tp03" src="https://github.com/user-attachments/assets/ef3b2948-f5c2-4142-88e2-443a1f0f80ad" />
 [Descargar archivo editable (.asta)](https://drive.google.com/file/d/1JJ2RUZbMRq8V5KyaqS3DJ1ExCtCuyWv_/view?usp=sharing)
 
 ### Domain Service
