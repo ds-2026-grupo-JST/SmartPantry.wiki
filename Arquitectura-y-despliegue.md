@@ -39,4 +39,7 @@ A continuación se presenta el diagrama UML de componentes del sistema:
 
 En este diagrama se representa de forma conceptual dónde se ejecuta cada parte del sistema.
 
-_Pendiente de elaboración._
+<img width="769" height="438" alt="Captura de pantalla 2026-09-10 a la(s) 12 19 03 a  m" src="https://github.com/user-attachments/assets/db29ff1d-4fc1-462d-816c-66176b3741f0" />
+
+[Descargar archivo editable del diagrama (.drawio)](https://drive.google.com/file/d/1dnHSeMSXu7wd82CvUeTYMtXvzHBJr5N6/view?usp=sharing)
+
