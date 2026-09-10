@@ -33,6 +33,8 @@ A continuación se presenta el diagrama UML de componentes del sistema:
 
 <img width="778" height="564" alt="Captura de pantalla 2026-09-09 a la(s) 11 42 39 p  m" src="https://github.com/user-attachments/assets/140e8026-0418-4aea-b70b-241f6fcd9ebb" />
 
+[Descargar archivo editable del diagrama (.drawio)](https://drive.google.com/file/d/1scw8gOq041_4DQb4U9cuqNzrSlcJmmhL/view?usp=sharing)
+
 ## Diagrama de despliegue
 
 En este diagrama se representa de forma conceptual dónde se ejecuta cada parte del sistema.
