@@ -9,7 +9,7 @@
 5. **Registrar notas personales:** Guardar observaciones privadas asociadas a los productos almacenados en la despensa.
 
 ## Diagrama conceptual de clases
-<img width="850" height="850" alt="DC DS tp03" src="https://github.com/user-attachments/assets/ef3b2948-f5c2-4142-88e2-443a1f0f80ad" />
+<img width="1878" height="1557" alt="Class Diagram0" src="https://github.com/user-attachments/assets/1d6f9943-74f8-44e9-8901-3a2ca5dcde56" />
 [Descargar archivo editable (.asta)](https://drive.google.com/file/d/1JJ2RUZbMRq8V5KyaqS3DJ1ExCtCuyWv_/view?usp=sharing)
 
 ## Justificación del Domain Service
